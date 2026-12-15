@@ -76,7 +76,7 @@ Estudante de Análise e Desenvolvimento de Sistemas, construindo aplicações e 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Matheus-Lacerda-Da-silva/Matheus-Lacerda-Da-silva/output/github-contribution-grid-snake-dark.svg" alt="Animação da cobrinha percorrendo minhas contribuições do GitHub">
+<img src="https://raw.githubusercontent.com/Matheus-Lacerda-Da-silva/Matheus-Lacerda-Da-silva/output/github-snake-dark.svg" alt="GitHub Contribution Snake">
 
 </div>
 
