@@ -1,68 +1,111 @@
-<h1 align="center">Olá, eu sou o Matheus Lacerda👋</h1>
+# Olá, eu sou o Matheus Lacerda! 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Estudante+de+ADS;Dev+Python+%26+TypeScript;Criando+projetos+com+React;Sempre+aprendendo+%F0%9F%9A%80" />
-</p>
+\<div align="center">
 
-<p align="center">
-  Estudante de Análise e Desenvolvimento de Sistemas<br>
-  Construindo projetos com Python, TypeScript e React 
-</p>
+### 💻 Desenvolvedor Full Stack
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/matheus-lacerda-9ba818211">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+**TypeScript • React • Node.js • PostgreSQL**
+
+Estudante de Análise e Desenvolvimento de Sistemas, construindo aplicações e soluções Full Stack.
+
+
+
+\</div>
 
 ---
 
-<h2 align="center">🛠️ Tecnologias</h2>
+## 🚀 Tecnologias
 
-<p align="center"><b>Linguagens</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts" />
-</p>
+\<div align="center">
 
-<p align="center"><b>Front-end</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,vite" />
-</p>
+### Linguagens
 
-<p align="center"><b>Banco de dados</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres" />
-</p>
+\<img src="[https://skillicons.dev/icons?i=ts,js,python,html,css](https://skillicons.dev/icons?i=ts,js,python,html,css)" />
 
-<p align="center"><b>Ferramentas</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+### Front-end
 
-<h2 align="center">📊 Estatísticas</h2>
+\<img src="[https://skillicons.dev/icons?i=react,vite,materialui,emotion](https://skillicons.dev/icons?i=react,vite,materialui,emotion)" />
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Matheus-Lacerda-Da-silva&show_icons=true&theme=tokyonight&hide_border=true&card_width=420&hide=issues" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matheus-Lacerda-Da-silva&layout=compact&theme=tokyonight&hide_border=true&card_width=420" />
-</p>
+### Back-end
+
+\<img src="[https://skillicons.dev/icons?i=nodejs](https://skillicons.dev/icons?i=nodejs)" />
+
+\<img src="[https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white](https://img.shields.io/badge/Hono-E36002?style=for-the-badge\&logo=hono\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/REST_API-005571?style=for-the-badge](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)" />
+
+### Banco de dados
+
+\<img src="[https://skillicons.dev/icons?i=postgres,supabase](https://skillicons.dev/icons?i=postgres,supabase)" />
+
+### Cloud e infraestrutura
+
+\<img src="[https://skillicons.dev/icons?i=cloudflare](https://skillicons.dev/icons?i=cloudflare)" />
+
+\<img src="[https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge\&logo=cloudflare\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge\&logo=cloudflare\&logoColor=white)" />
+
+### Ferramentas
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,obsidian](https://skillicons.dev/icons?i=git,github,vscode,postman,obsidian)" />
+
+\<img src="[https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge\&logo=vitest\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge\&logo=eslint\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Wrangler-F38020?style=for-the-badge&logo=cloudflare&logoColor=white](https://img.shields.io/badge/Wrangler-F38020?style=for-the-badge\&logo=cloudflare\&logoColor=white)" />
+
+\</div>
 
 ---
+
+## 📊 Estatísticas do GitHub
+
+\<div align="center">
+
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=Matheus-Lacerda-Da-silva&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Matheus-Lacerda-Da-silva\&show_icons=true\&theme=tokyonight\&include_all_commits=true\&count_private=true)" />
+
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Matheus-Lacerda-Da-silva&layout=compact&langs_count=8&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=Matheus-Lacerda-Da-silva\&layout=compact\&langs_count=8\&theme=tokyonight)" />
+
+\</div>
+
 ---
-<h2 align="center">🐍 Minha jornada de commits</h2>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Matheus-Lacerda-Da-silva/Matheus-Lacerda-Da-silva/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Matheus-Lacerda-Da-silva/Matheus-Lacerda-Da-silva/output/github-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/Matheus-Lacerda-Da-silva/Matheus-Lacerda-Da-silva/output/github-snake.svg" />
-  </picture>
-</p>
+## 🐍 Minha jornada de commits
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/Matheus-Lacerda-Da-silva/Matheus-Lacerda-Da-silva/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Matheus-Lacerda-Da-silva/Matheus-Lacerda-Da-silva/output/github-contribution-grid-snake-dark.svg)" alt="Animação da cobrinha percorrendo minhas contribuições do GitHub" />
+
+\</div>
+
 ---
 
-<h2 align="center">🌱 Agora estou</h2>
+## 🌱 Atualmente
 
-<p align="center">
-  💰 Construindo o <b>Your-Finance-control</b>, um sistema de controle de gastos com alertas<br>
-  📚 Aprofundando em TypeScript e React<br>
-  🎯 Montando um portfólio com projetos práticos
-</p>
+- 🚀 Desenvolvendo o **Your Financial Control**, uma aplicação Full Stack de controle financeiro pessoal.
+- 📚 Aprimorando meus conhecimentos em TypeScript, React e Node.js.
+- 🗄️ Estudando PostgreSQL, SQL e desenvolvimento de APIs REST.
+- 💻 Construindo projetos práticos e evoluindo como desenvolvedor.
+
+---
+
+## ⭐ Projeto em destaque
+
+\<div align="center">
+
+### 💚 Your Financial Control
+
+Aplicação Full Stack para gerenciamento de finanças pessoais, com controle de receitas, despesas, categorias e metas financeiras.
+
+
+
+
+
+**Tecnologias:** React, TypeScript, Vite, Material UI, Hono, Node.js, PostgreSQL, Supabase e Cloudflare.
+
+\</div>
+
+---
+
+\<div align="center">
+
+### Obrigado pela visita! 👋
+
+⭐ Sempre aprendendo, desenvolvendo e evoluindo.
+
+\</div>
